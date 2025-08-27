@@ -1,0 +1,5 @@
+{
+  "name": "Database Guide Tirta Ayu",
+  "description": "A comprehensive application for managing tour guides for Tirta Ayu Hotel & Restaurant, featuring a complete guide database, photo uploads, search functionality, and gender-based statistics in an elegant user interface.",
+  "requestFramePermissions": []
+}
